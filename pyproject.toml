@@ -1,0 +1,9 @@
+[project]
+name = "csv-to-json-cli"
+version = "0.1.0"
+description = "Convert CSV files with a header row into JSON arrays."
+authors = [{ name = "R. Morales" }]
+requires-python = ">=3.10"
+
+[project.scripts]
+csv2json = "src.csv2json:main"
